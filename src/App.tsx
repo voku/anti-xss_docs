@@ -5,10 +5,10 @@
 
 import { CodeBlock } from './components/CodeBlock';
 import { 
-  ShieldCheck, AlertTriangle, Terminal, Package, 
-  Github, Layers, Search, Zap, Code, FileCode2,
+  ShieldCheck, AlertTriangle, Terminal, Package, Layers, Search, Zap, Code, FileCode2,
   CheckCircle2, ArrowRight, ArrowUp
 } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 import { motion, useScroll, useTransform, useMotionValueEvent, AnimatePresence } from 'motion/react';
 import { useState } from 'react';
 
@@ -145,7 +145,7 @@ export default function App() {
             <div className="p-6 md:p-8 flex flex-col md:flex-row gap-8 md:gap-6 items-stretch md:items-center relative bg-slate-50/50">
               {/* Dirty Input */}
               <motion.div 
-                whileHover={{ y: -4, shadow: '0 10px 25px -5px rgba(239, 68, 68, 0.1)' }}
+                whileHover={{ y: -4 }}
                 className="flex-1 bg-white p-5 rounded-xl border border-red-100 shadow-sm relative group transition-all"
               >
                 <div className="absolute -top-3 right-4 bg-red-50 text-red-600 border border-red-100 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wide flex items-center gap-1 shadow-sm">
@@ -198,7 +198,7 @@ export default function App() {
               
               {/* Clean Output */}
               <motion.div 
-                whileHover={{ y: -4, shadow: '0 10px 25px -5px rgba(16, 185, 129, 0.1)' }}
+                whileHover={{ y: -4 }}
                 className="flex-1 bg-white p-5 rounded-xl border border-emerald-100 shadow-sm relative transition-all"
               >
                 <div className="absolute -top-3 right-4 bg-emerald-50 text-emerald-700 border border-emerald-100 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wide flex items-center gap-1 shadow-sm">
